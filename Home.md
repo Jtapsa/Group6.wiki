@@ -1,1 +1,2 @@
-Welcome to the Group6 wiki!
+### Welcome to the Group6 wiki!
+
