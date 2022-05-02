@@ -1,6 +1,10 @@
 We received an extra DC motor so now we got the parts required for the project and the ones we were missing we are going to make ourselves. Required wheels are going be 3d printed and the bases are gonna be made by laser cutting. We programmed the face recognition by using openCV library and Inruin web camera application which we can apply live camera feed directly to computer via cellphone.
 
 
+![image](https://user-images.githubusercontent.com/90451715/166293527-5c7fdaee-b352-47b8-aeab-08894ab043db.png)
+
+
+
 Eemeli: 3D design for the wheels, and 2D desing for the base.
 
 
