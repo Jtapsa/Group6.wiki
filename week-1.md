@@ -13,7 +13,7 @@ https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e
 
 https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
 
-Eemeli: 3D model and the presentation, project idea search from the internet.
+Eemeli: 3D model and the firts presentation, project idea search from the internet.
 
 Joonas: Project idea search from the internet and valuation of the coding level required for them.
 
