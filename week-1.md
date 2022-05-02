@@ -19,4 +19,4 @@ Joonas: Project idea search from the internet and valuation of the coding level 
 
 Petri: Got the part set for the project.
 
-Maria: Helped to look for a project idea.
+Maria: Looked for a project idea from the internet.
