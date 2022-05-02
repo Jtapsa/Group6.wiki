@@ -1,6 +1,6 @@
 ### In right you can find project documentation:
 
-### * Final report
+* Final report
 
 ### * Introductory report
 
