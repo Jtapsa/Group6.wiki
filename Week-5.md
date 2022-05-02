@@ -25,5 +25,7 @@ Photos of the assembly
 
 
 
+Eemeli and Joonas: Assembly, testing and configuration of the robot.
 
+Petri: documentation of the process, pictures etc.
 
