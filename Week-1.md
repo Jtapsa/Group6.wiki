@@ -62,15 +62,19 @@ After we decided our project idea, Eemeli created first models about project.
 
 ## Summary of Week:
 
-Eemeli: 3D model and the firts presentation, project idea search from the internet.
-Time spend: 5h for modeling and 1 - 2 idea search. 
+Eemeli: 3D model and the first presentation, project idea search from the internet.
 
 Joonas: Project idea search from the internet and valuation of the coding level required for them. 
-Time spend: 5h for searching solutions and examples. 
 
 Petri: Got the part set for the project.
 
 Maria: Looked for a project idea from the internet.
+
+## Time spend:
+
+Eemeli: 5h for modeling and 1 - 2 h idea search. 
+
+Joonas: 4h for idea search and 1 h coding examples.
 
 ## What we learn:
 
