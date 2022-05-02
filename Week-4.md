@@ -32,11 +32,17 @@ Eemeli make needed changes about 3D - design and separate wheels + hoop. Joonas 
 
 ## Summary of Week:
 
-Eemeli, Joonas and Petri: Tutoring time and finishing up sketches and designs required for the laser cutting and printing. Figuring out the wiring of the project.
+Eemeli: Finishing up sketches and designs required for the laser cutting and printing.
 
-Maria: Due to having covid was unable to attend the tutoring time. Instead was working on the documentation.
+Joonas: Get information about robot movements and try to find solution for circuit.
+
+Petri: Help Joonas and Eemeli to each others jobs in group meeting time.
+
+Maria: Due to having covid was unable to attend the group meeting time. Instead was working on the documentation.
 
 ## Time spend: 
+
+Eemeli: 5h about making needed changes to 3D wheel design.
 
 ## What we learn:
 
