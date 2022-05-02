@@ -47,12 +47,12 @@ Maria: Helped to look for a best way to do the face recognition.
 
 ## Time spend: 
 
-Joonas : 5h for searching solutions and examples.
+Joonas : 8h for coding face recognition and testing it + 3h design, assembling and testing circuit + 4 h coding + finding examples for movements.
 
-Eemeli : 6h for modeling.
+Eemeli : 8h designing wheels + 3 h designing body.
 
 ## What we learn:
 
-Joonas: 
+Joonas: I learn about using OpenCV library and how it recognise faces. I also get some knowledge about Arduino coding and using Tinkercard for design circuits.
 
-Eemeli:
+Eemeli: I learn a lot of more about, using vision 360 and designing components for that. Also learn about using Inkscape.
