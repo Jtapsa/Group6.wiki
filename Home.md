@@ -16,3 +16,7 @@
 
 * ### Week 5
 
+* ### Video:
+
+![](https://vimeo.com/705498373)
+
