@@ -14,12 +14,19 @@ We received feedback about design and eemeli create new improved version of desi
 
 ### Finding solution to implement face tracking/recognition software:
 
-One of our first priority was to make sure that we can implement face tracking from live video. Otherwise whole idea should have been changed. First seems like there wouldn't be good option, because almost all usable solutions are inten either to Anrdoir or Apple phones.  We considered it important that the usability of the code should not be device dependent. For that we found good solutions:
+One of our first priority was to make sure that we can implement face tracking from live video. Otherwise whole idea should have been changed. First seems like there wouldn't be good option, because almost all usable solutions are inten either to Anrdoir or Apple phones.  We considered it important that the usability of the code should not be device dependent. For that Joonas found good solutions:
 
 Iruin: sending live video from phone to computer --> https://iriun.com
+&nbsp;
 OpenCV: Ready trained neural network for face recognition/detection --> https://opencv.org
 
 ### Ordering additional components:
+
+Help to detecting needed additional components, we get help from ivan and internet and we order one additional DC motor.
+
+### Defining which components to 3D print and, which one to laser cut:
+
+We decided in that point, that we will 3D print body + support pillars and back wheels.
 
 
 Eemeli: New 3D model, feedback analysis and improvements to the design.
