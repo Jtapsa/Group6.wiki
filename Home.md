@@ -18,4 +18,5 @@
 
 * ### Video:
 
-[![Watch the video](https://vimeo.com/705498373)](https://youtu.be/T-D1KVIuvjA)
+<video src='https://vimeo.com/705498373' width=580/>
+ 
