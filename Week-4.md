@@ -20,9 +20,23 @@ We find found couple example about connecting 2 dc-motor to HC-05 and got some a
 
 ![image001](https://user-images.githubusercontent.com/73113013/166342320-d8dcce88-23e4-4961-9877-b7bc948f4371.jpg)
 
+## Problems:
 
+About 3D-printing, we got feedback that, we cannot print wheel and hoop in same time. This require changes and delay our printing schedule.
 
+We don't know how to connect circuit correctly with HC-05
+
+### Solution:
+
+Eemeli make needed changes about 3D - design and separate wheels + hoop. Joonas ask help from teacher about circuit connection.
+
+## Summary of Week:
 
 Eemeli, Joonas and Petri: Tutoring time and finishing up sketches and designs required for the laser cutting and printing. Figuring out the wiring of the project.
 
 Maria: Due to having covid was unable to attend the tutoring time. Instead was working on the documentation.
+
+## Time spend: 
+
+## What we learn:
+
