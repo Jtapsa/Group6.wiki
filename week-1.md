@@ -8,6 +8,14 @@ During the first week we introduced our project idea. We also made a telegram gr
 
 ### Deciding project topic:
 
+Deciding project topic was very smooth decision and everyone was excited about our project idea. We found couple interesting example project and decide to do our kind of combination about that.
+
+Project inspiration we took from Arduino Project Hub and more specifically from those project: 
+
+https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
+
+https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
+
 
  
 
@@ -18,11 +26,6 @@ During the first week we introduced our project idea. We also made a telegram gr
 
 
 
-Link to a project pages which we used as reference
-
-https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
-
-https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
 
 Eemeli: 3D model and the firts presentation, project idea search from the internet.
 
