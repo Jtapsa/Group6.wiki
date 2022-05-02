@@ -4,10 +4,14 @@ We received an extra DC motor so now we got the parts required for the project a
 * Get working version of face recognition 
 * Finishing designs about 3D printing back wheels and laser cutting robot body
 * Collecting additional component.
+* Designing circuit for components.
 
 
 ### Get working version of face recognition:
 
+After several bugs and frustrated hours, we get working code for face recognition and one major goal was achieved.
+
+### Finishing designs about 3D printing back wheels and laser cutting robot body:
 
 ![image](https://user-images.githubusercontent.com/90451715/166293527-5c7fdaee-b352-47b8-aeab-08894ab043db.png)
 
