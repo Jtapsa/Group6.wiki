@@ -7,4 +7,8 @@ Pohjalevyn 2d malli laserleikkausta varten.
 3d malli koko robotista josta pohjalevyt otettu 2d mallina inkscapeen.
 ![image](https://user-images.githubusercontent.com/90451715/166247770-c560b7c7-0b69-4a31-8cfd-a0d886d6235d.png)
 
+Vanne ja rengas piti tulostaa erikseen eri muoveista, joten molemmat mallit eroteltuina
+![image](https://user-images.githubusercontent.com/90451715/166248193-99a63af1-7531-4a03-b7f0-f0b7a145e7d7.png)
+
+
 
