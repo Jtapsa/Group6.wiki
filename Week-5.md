@@ -9,6 +9,7 @@ Pohjalevyn 2d malli laserleikkausta varten.
 
 Vanne ja rengas piti tulostaa erikseen eri muoveista, joten molemmat mallit eroteltuina
 ![image](https://user-images.githubusercontent.com/90451715/166248193-99a63af1-7531-4a03-b7f0-f0b7a145e7d7.png)
+![image](https://user-images.githubusercontent.com/90451715/166248362-da08f672-8d63-4b37-82db-f0e284bcc9d6.png)
 
 
 
