@@ -18,6 +18,8 @@ Photos of the assembly
 
 ![photo6017121247961396934](https://user-images.githubusercontent.com/90451715/166256662-5c26bd3c-859f-4dad-9aaf-c807a9b1ff4d.jpg)
 ![photo6017121247961396935](https://user-images.githubusercontent.com/90451715/166256650-aaf7acd9-cf21-4cdc-a8fa-50b11c2f385f.jpg)
+![photo1651503497](https://user-images.githubusercontent.com/90451715/166291976-f12f12f2-7ca1-425d-9963-5f4364b1690d.jpeg)
+![photo1651503497 (1)](https://user-images.githubusercontent.com/90451715/166291990-0b91b6ce-e3b2-472a-851e-c413cb8c1827.jpeg)
 
 
 
