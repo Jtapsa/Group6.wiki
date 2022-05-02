@@ -63,8 +63,10 @@ After we decided our project idea, Eemeli created first models about project.
 ## Summary of Week:
 
 Eemeli: 3D model and the firts presentation, project idea search from the internet.
+Time spend: 5h for modeling and 1 - 2 idea search. 
 
-Joonas: Project idea search from the internet and valuation of the coding level required for them.
+Joonas: Project idea search from the internet and valuation of the coding level required for them. 
+Time spend: 5h for searching solutions and examples. 
 
 Petri: Got the part set for the project.
 
@@ -73,3 +75,5 @@ Maria: Looked for a project idea from the internet.
 ## What we learn:
 
 Joonas: I learn about, how much information you can find from internet. Some of the information is useless, but you can find so much good information, which to utilize. Often you don't have to reinventing the wheel.
+
+Eemeli: I learn about, using Fusion 360 software and designing 3D elements in that.
