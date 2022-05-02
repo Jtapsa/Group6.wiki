@@ -13,7 +13,7 @@ Deciding project topic was very smooth decision and everyone was excited about o
 Project inspiration we took from Arduino Project Hub and more specifically from those project: 
 
 &nbsp;
-<img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+<img src="https://hackster.imgix.net/uploads/attachments/303722/fokr9zlj2gf88ck_large_w6SQDsQ97w.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
 &nbsp;
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
 
