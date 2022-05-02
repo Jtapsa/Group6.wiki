@@ -1,6 +1,6 @@
 During the first week we introduced our project idea. We also made a telegram group for the project and started to discuss how we will divide the workload. We started to think of the idea of our project and worked towards making the idea better. Also the first plan of the model of the moving robot was made.
 
-First model: 
+****First model: 
 
 ![image](https://user-images.githubusercontent.com/90451715/166250341-f764cb9c-a78a-4528-b107-8915264e7fe0.png)
 ![image](https://user-images.githubusercontent.com/90451715/166250440-86a21052-1f5a-4a82-9889-d58ef4855691.png)
