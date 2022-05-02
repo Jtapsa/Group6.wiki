@@ -7,3 +7,5 @@ Eemeli: New 3D model, feedback analysis and improvements to the design.
 Joonas: Research for the coding and started working on the code.
 
 Petri:
+
+Maria: Research for the codes.
