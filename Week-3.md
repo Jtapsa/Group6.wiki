@@ -26,15 +26,33 @@ This goal we achieved at the same time, because we was in tutoring time and got 
 
 <img width="666" alt="Screenshot 2022-05-03 at 1 51 40" src="https://user-images.githubusercontent.com/73113013/166339238-10e0a881-e9da-48b2-9e3a-5bf5483e2e41.png">
 
+## Problems:
+
+After assembling circuit, Joonas started to coding movements and notice major problem = we need additional HC-05 component to controlling car via Bluetooth.
+
+### Solution: 
+
+Ordering needed component from teacher.
 
 
+## Summary of Week:
 
 Eemeli: 3D design for the wheels, and 2D desing for the base.
 
-
 Joonas: Programming of the facial recognition.
-
 
 Petri: Got us the extra DC motor.
 
 Maria: Helped to look for a best way to do the face recognition.
+
+## Time spend: 
+
+Joonas : 5h for searching solutions and examples.
+
+Eemeli : 6h for modeling.
+
+## What we learn:
+
+Joonas: 
+
+Eemeli:
