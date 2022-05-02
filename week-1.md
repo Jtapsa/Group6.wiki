@@ -11,14 +11,21 @@ During the first week we introduced our project idea. We also made a telegram gr
 Deciding project topic was very smooth decision and everyone was excited about our project idea. We found couple interesting example project and decide to do our kind of combination about that.
 
 Project inspiration we took from Arduino Project Hub and more specifically from those project: 
-
+&nbsp;
 <img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+&nbsp;
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
 
+&nbsp;
 <img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+
+&nbsp;
+
 https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
 
+&nbsp;
 <img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+&nbsp;
 https://create.arduino.cc/projecthub/junejarohan/ball-tracking-robot-7a9865?ref=search&ref_id=360%20degree%20moving&offset=3
 
 
