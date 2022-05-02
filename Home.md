@@ -18,4 +18,4 @@
 
 * ### Video:
 
-<img src="https://vimeo.com/705498373" width="528" />
+[![Watch the video](https://vimeo.com/705498373)](https://youtu.be/T-D1KVIuvjA)
