@@ -14,3 +14,5 @@ Joonas: Programming of the facial recognition.
 
 
 Petri: Got us the extra DC motor.
+
+Maria: Helped to look for a best way to do the face recognition.
