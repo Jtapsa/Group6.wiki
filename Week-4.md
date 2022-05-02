@@ -42,7 +42,13 @@ Maria: Due to having covid was unable to attend the group meeting time. Instead 
 
 ## Time spend: 
 
-Eemeli: 5h about making needed changes to 3D wheel design.
+Eemeli: 5h about making needed changes to 3D wheel design and finishing laser cut design.
+
+Joonas 3h about finding moving code examples + 5h to trying find solution for circuit connections.
 
 ## What we learn:
+
+Joonas: More about Arduino coding and how to use via USB cable and how to select right port in python code.
+
+Eemeli: Editing 3D sketches and what laser cutting requires (line size etc.)
 
