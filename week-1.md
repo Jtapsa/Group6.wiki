@@ -3,7 +3,8 @@ During the first week we introduced our project idea. We also made a telegram gr
 ### Our goal about 1 week was:
 * Decide project topic
 * Find information about needed additional components and best way to implement everything
-* decide on the division of labor
+* Decide on the division of labor
+* Generate first model
 
 
 ### Deciding project topic:
@@ -37,14 +38,21 @@ https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-
 
 https://create.arduino.cc/projecthub/junejarohan/ball-tracking-robot-7a9865?ref=search&ref_id=360%20degree%20moving&offset=3
 
+### Find information about needed additional components and best way to implement everything:
 
- 
+We found, that best way to create 360 degree moving is using 2 DC motor at the back of robot and free moving wheel in front. Free moving wheel, would be so difficult to create by ourself, because no one have earlier experience about 3D modeling and printing. So we decided to buy it directly from Motonet, because it only cost 2€.
+
+https://www.motonet.fi/fi/tuote/7001432/Kalustepyora-kaantyva-45-mm
 
 ### First model: 
+ 
+After we decided our project idea, Eemeli created first models about project.
 
 ![image](https://user-images.githubusercontent.com/90451715/166250341-f764cb9c-a78a-4528-b107-8915264e7fe0.png)
 ![image](https://user-images.githubusercontent.com/90451715/166250440-86a21052-1f5a-4a82-9889-d58ef4855691.png)
 
+
+### Decide on the division of labor: 
 
 
 
