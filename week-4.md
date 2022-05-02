@@ -6,3 +6,5 @@ A photo from the tutoring session.
 We also realized that we need an additional component, an HC-05 bluetooth receiver to send commands to Arduino. Additionally, we started and mostly finished coding the movement for our robot on Arduino.
 
 Eemeli, Joonas and Petri: Tutoring time and finishing up sketches and designs required for the laser cutting and printing. Figuring out the wiring of the project.
+
+Maria: Due to having covid was unable to attend the tutoring time. Instead was working on the documentation.
