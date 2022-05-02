@@ -11,6 +11,7 @@ During the first week we introduced our project idea. We also made a telegram gr
 Deciding project topic was very smooth decision and everyone was excited about our project idea. We found couple interesting example project and decide to do our kind of combination about that.
 
 Project inspiration we took from Arduino Project Hub and more specifically from those project: 
+
 &nbsp;
 <img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
 &nbsp;
