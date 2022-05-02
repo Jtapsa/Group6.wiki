@@ -32,3 +32,4 @@ Eemeli and Joonas: Assembly, testing and configuration of the robot.
 
 Petri: documentation of the process, pictures etc.
 
+Maria: Doing the documentation of the process.
