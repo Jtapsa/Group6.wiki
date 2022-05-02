@@ -1,0 +1,7 @@
+We did a face tracking robot which can measure the distance between identified face and the center of the picture and adjust the picture so the face would be in the middle, to do so it has 2 dc motors that can rotate the machine or move forward or backwards if activated at the same time. We were missing tires so we 3d printed them ourselves. We failed at adjusting the rotation of the motors so the movement would be more fluent and not as bulky as it is right now. We succeeded in the fabrication itself and the robot came out just the way we imagined it would when we first made the 3d sketch.
+
+We think this project would be very sustainable caused by the increasing amount of remote work and meetings and it could help balance the remote video so you wouldn't be hopping in and out of the picture but rather stay in the middle because the camera itself would move with you.
+
+What we would do in the future is to gather for meetings more frequently because trying to communicate via telegram etc was a bit difficult and we really can't do physical work remotely.
+
+Course was very useful for the future as we got to see what it's like to build an actual machine and code it. The problems we faced helps us understand what to do differently in the future.
