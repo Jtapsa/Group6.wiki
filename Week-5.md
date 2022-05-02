@@ -13,8 +13,9 @@ Wheel and rims separately because they were made out of different kind of plasti
 
 photos of the assembly 
 
-![photo6017121247961396935](https://user-images.githubusercontent.com/90451715/166256650-aaf7acd9-cf21-4cdc-a8fa-50b11c2f385f.jpg)
 ![photo6017121247961396934](https://user-images.githubusercontent.com/90451715/166256662-5c26bd3c-859f-4dad-9aaf-c807a9b1ff4d.jpg)
+![photo6017121247961396935](https://user-images.githubusercontent.com/90451715/166256650-aaf7acd9-cf21-4cdc-a8fa-50b11c2f385f.jpg)
+
 
 
 
