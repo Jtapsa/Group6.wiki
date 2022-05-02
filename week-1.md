@@ -60,6 +60,7 @@ After we decided our project idea, Eemeli created first models about project.
 * Helping to find information + other area : Petri
 
 
+## Summary of Week:
 
 Eemeli: 3D model and the firts presentation, project idea search from the internet.
 
@@ -68,3 +69,7 @@ Joonas: Project idea search from the internet and valuation of the coding level 
 Petri: Got the part set for the project.
 
 Maria: Looked for a project idea from the internet.
+
+## What we learn:
+
+
