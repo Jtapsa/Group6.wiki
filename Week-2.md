@@ -38,7 +38,7 @@ Petri:
 
 Maria: Research for the codes.
 
-##Time spend: 
+## Time spend: 
 
 Joonas : 5h for searching solutions and examples.
 
