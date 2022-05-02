@@ -4,3 +4,7 @@ Renkaat 3d malli tulostusta varten.
 Pohjalevyn 2d malli laserleikkausta varten.
 ![piirustus pohja](https://user-images.githubusercontent.com/90451715/166247145-06f9701f-afcf-4d7d-9470-2a5481b5aaeb.svg)
 
+3d malli koko robotista josta pohjalevyt otettu 2d mallina inkscapeen.
+![image](https://user-images.githubusercontent.com/90451715/166247770-c560b7c7-0b69-4a31-8cfd-a0d886d6235d.png)
+
+
