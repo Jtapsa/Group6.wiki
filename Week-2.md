@@ -31,8 +31,14 @@ We decided in that point, that we will 3D print body + support pillars and back 
 ## Summary of Week:
 
 Eemeli: New 3D model, feedback analysis and improvements to the design.
+&nbsp;
+Time spend: 6h for modeling.
+&nbsp;
 
 Joonas: Research for the coding and started working on the code.
+&nbsp;
+Time spend: 5h for searching solutions and examples. 
+&nbsp;
 
 Petri:
 
