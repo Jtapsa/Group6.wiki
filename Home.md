@@ -19,7 +19,7 @@
 * ### Video:
 
 
-https://user-images.githubusercontent.com/73113013/166317910-879dc5ad-6d7c-4516-9b6e-969bac2401d7.mov
+[![Little red riding hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/705498373 "Face Tracking Robot")
 
 
  
