@@ -22,6 +22,13 @@ Eemeli achieve our second major goal and design 3D printable wheels and body to 
 
 ### Collecting additional component + Designing circuit for components:
 
+This goal we achieved at the same time, because we was in tutoring time and got additional DC-motor. By help of tutoring time, we create first version of circuit.
+
+<img width="666" alt="Screenshot 2022-05-03 at 1 51 40" src="https://user-images.githubusercontent.com/73113013/166339238-10e0a881-e9da-48b2-9e3a-5bf5483e2e41.png">
+
+
+
+
 Eemeli: 3D design for the wheels, and 2D desing for the base.
 
 
