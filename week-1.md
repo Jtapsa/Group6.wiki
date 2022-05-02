@@ -14,10 +14,13 @@ Project inspiration we took from Arduino Project Hub and more specifically from 
 
 &nbsp;
 <img src="https://hackster.imgix.net/uploads/attachments/303722/fokr9zlj2gf88ck_large_w6SQDsQ97w.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+
 &nbsp;
+
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
 
 &nbsp;
+
 <img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
 
 &nbsp;
@@ -25,11 +28,12 @@ https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e
 https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
 
 &nbsp;
-<img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+
+<img src="https://hackster.imgix.net/uploads/attachments/1253113/servo_arrangement_DK0x6pssKp.jpg?auto=compress%2Cformat&w=680&h=510&fit=max" width="528" />
+
 &nbsp;
+
 https://create.arduino.cc/projecthub/junejarohan/ball-tracking-robot-7a9865?ref=search&ref_id=360%20degree%20moving&offset=3
-
-
 
 
  
