@@ -18,5 +18,5 @@
 
 * ### Video:
 
-<video src='https://vimeo.com/705498373' width=580/>
+<video src='https://vimeo.com/manage/videos/705498373' width=580/>
  
