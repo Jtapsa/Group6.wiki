@@ -12,7 +12,15 @@ We received feedback about design and eemeli create new improved version of desi
 
 ![image](https://user-images.githubusercontent.com/90451715/166251367-0ea376fa-067f-434c-be65-0ec146d9b5ca.png)
 
-### Improving project design:
+### Finding solution to implement face tracking/recognition software:
+
+One of our first priority was to make sure that we can implement face tracking from live video. Otherwise whole idea should have been changed. First seems like there wouldn't be good option, because almost all usable solutions are inten either to Anrdoir or Apple phones.  We considered it important that the usability of the code should not be device dependent. For that we found good solutions:
+
+Iruin: sending live video from phone to computer --> https://iriun.com
+OpenCV: Ready trained neural network for face recognition/detection --> https://opencv.org
+
+### Ordering additional components:
+
 
 Eemeli: New 3D model, feedback analysis and improvements to the design.
 
