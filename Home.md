@@ -18,5 +18,4 @@
 
 * ### Video:
 
-
-<iframe src="https://vimeo.com/705498373" frameBorder="0"/>
+<img src="https://vimeo.com/705498373" width="528" />
