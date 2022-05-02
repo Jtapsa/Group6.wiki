@@ -4,6 +4,8 @@ We received an extra DC motor so now we got the parts required for the project a
 ![image](https://user-images.githubusercontent.com/90451715/166293527-5c7fdaee-b352-47b8-aeab-08894ab043db.png)
 
 
+![image](https://user-images.githubusercontent.com/90451715/166293665-9ad83d0a-ccfa-4190-a76f-55482adf265e.png)
+
 
 Eemeli: 3D design for the wheels, and 2D desing for the base.
 
