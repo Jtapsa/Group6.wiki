@@ -16,10 +16,8 @@
 
 * ### Week 5
 
-* ### Video:
-
-
-[![Little red riding hood](https://vimeo.com/705498373)](https://vimeo.com/705498373 "Face Tracking Robot")
+* ### Link to Video:
+https://vimeo.com/705498373
 
 
  
