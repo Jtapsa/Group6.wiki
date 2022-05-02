@@ -54,10 +54,14 @@ After we decided our project idea, Eemeli created first models about project.
 
 ### Decide on the division of labor: 
 
-Coding: Joonas &nbsp;
-Designing: Eemeli &nbsp;
-Helping to find information + other area : Maria &nbsp;
-Helping to find information + other area : Petri &nbsp;
+Coding: Joonas
+&nbsp;
+Designing: Eemeli
+&nbsp;
+Helping to find information + other area : Maria
+&nbsp;
+Helping to find information + other area : Petri
+&nbsp;
 
 
 
