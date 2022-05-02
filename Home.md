@@ -1,6 +1,6 @@
 ##  Welcome to the Group6 wiki!
 
-## In right you can find project documentation:
+### In right you can find project documentation:
 
 * ### Final report
 
