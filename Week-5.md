@@ -1,3 +1,6 @@
+This week we just focused on getting this robot ready and running so most of the time we were in the fablab finishing the project. We faced many challenges and problems in the assembly process, like one of the rims breaking but we solved it by printing a new one which took several hours. We also broke our phone holder but didn't have the time required to print a new one so we ended up just kind of gluing it back together. We also made side panels to this robot so everything wasn't just kind of hanging out of the sides.
+
+
 3D design of wheels for printing
 
 ![image](https://user-images.githubusercontent.com/90451715/166246924-094fdc00-5ca3-42c5-b718-9e20b8a094b3.png)
