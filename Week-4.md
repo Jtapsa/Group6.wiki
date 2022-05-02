@@ -17,7 +17,11 @@ We had booked tutoring time about circuit connections changes and receiving addi
 
 We find found couple example about connecting 2 dc-motor to HC-05 and got some achievments.
 
-We also realized that we need an additional component, an HC-05 bluetooth receiver to send commands to Arduino. Additionally, we started and mostly finished coding the movement for our robot on Arduino.
+
+![image001](https://user-images.githubusercontent.com/73113013/166342320-d8dcce88-23e4-4961-9877-b7bc948f4371.jpg)
+
+
+
 
 Eemeli, Joonas and Petri: Tutoring time and finishing up sketches and designs required for the laser cutting and printing. Figuring out the wiring of the project.
 
