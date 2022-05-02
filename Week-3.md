@@ -13,11 +13,14 @@ After several bugs and frustrated hours, we get working code for face recognitio
 
 ### Finishing designs about 3D printing back wheels and laser cutting robot body:
 
+Eemeli achieve our second major goal and design 3D printable wheels and body to laser cut.
+
 ![image](https://user-images.githubusercontent.com/90451715/166293527-5c7fdaee-b352-47b8-aeab-08894ab043db.png)
 
 
 ![image](https://user-images.githubusercontent.com/90451715/166293665-9ad83d0a-ccfa-4190-a76f-55482adf265e.png)
 
+### Collecting additional component + Designing circuit for components:
 
 Eemeli: 3D design for the wheels, and 2D desing for the base.
 
