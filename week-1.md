@@ -12,9 +12,16 @@ Deciding project topic was very smooth decision and everyone was excited about o
 
 Project inspiration we took from Arduino Project Hub and more specifically from those project: 
 
+<img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
 
+<img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
 https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
+
+<img src="https://hackster.imgix.net/uploads/cover_image/file/101466/image22.jpg?auto=compress%2Cformat&w=900&h=675&fit=min" width="528" />
+https://create.arduino.cc/projecthub/junejarohan/ball-tracking-robot-7a9865?ref=search&ref_id=360%20degree%20moving&offset=3
+
+
 
 
  
