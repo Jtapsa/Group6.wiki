@@ -72,4 +72,4 @@ Maria: Looked for a project idea from the internet.
 
 ## What we learn:
 
-Joonas: I learn about, how much information you can find from internet. Some of the information is useless, but you can find so much good information, which to utilize. Often you don't have to reinventing the wheel.
+###### Joonas: I learn about, how much information you can find from internet. Some of the information is useless, but you can find so much good information, which to utilize. Often you don't have to reinventing the wheel.
