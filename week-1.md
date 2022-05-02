@@ -1,5 +1,9 @@
 Introduction of the project. During the first week we made a telegram group for the project and started to discuss how we will divide the workload. We started to think of the idea of our project and worked towards making the idea better. Also the first plan of the model of the moving robot was made.
 
+First model: 
+![image](https://user-images.githubusercontent.com/90451715/166250341-f764cb9c-a78a-4528-b107-8915264e7fe0.png)
+
+
 Link to a project pages which we used as reference
 
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
