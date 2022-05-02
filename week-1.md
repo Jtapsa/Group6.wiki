@@ -1,4 +1,4 @@
-Introduction of the project. During the first week we made a telegram group for the project and started to discuss how we will divide the workload. We started to think of the idea of our project and worked towards making the idea better. Also the first plan of the model of the moving robot was made.
+During the first week we introduced our project idea. We also made a telegram group for the project and started to discuss how we will divide the workload. We started to think of the idea of our project and worked towards making the idea better. Also the first plan of the model of the moving robot was made.
 
 First model: 
 
@@ -18,3 +18,5 @@ Eemeli: 3D model and the presentation, project idea search from the internet.
 Joonas: Project idea search from the internet and valuation of the coding level required for them.
 
 Petri: Got the part set for the project.
+
+Maria: Helped to look for a project idea.
