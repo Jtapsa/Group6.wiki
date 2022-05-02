@@ -1,6 +1,6 @@
 During week 4 we wanted to start printing components and coding movements.
 
-### Our goal about 4 week was:
+### Our goal about week 4 was:
 * 3D Printing wheels   
 * Designing circuit for components
 
