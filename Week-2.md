@@ -28,6 +28,14 @@ Help to detecting needed additional components, we get help from ivan and intern
 
 We decided in that point, that we will 3D print body + support pillars and back wheels.
 
+## Problems:
+
+We get noticed and get feedback that we have no reasons to 3D print body, because it take so much tim e to 3D print it and we just can laser cut needed body.
+
+### Solution: 
+
+Redesign body for laser cut.
+
 ## Summary of Week:
 
 Eemeli: New 3D model, feedback analysis and improvements to the design
