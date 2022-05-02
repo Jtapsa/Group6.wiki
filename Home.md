@@ -1,4 +1,4 @@
-### Welcome to the Group6 wiki!
+## Welcome to the Group6 wiki!
 
 ### In right you can find project documentation:
 
