@@ -36,7 +36,9 @@ https://create.arduino.cc/projecthub/tangielsky/shaking-arduino-dice-39fc6a?ref=
 
 ## Sustainable design:
 
- 
+We have decided use project, which is more challenging in coding point in view than engineering. This way we don't need as much additional material. For example by tracking face we use phone camera instead of requiring additional camera component.
+
+
 
 ## First model:
 
