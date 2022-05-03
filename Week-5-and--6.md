@@ -64,7 +64,18 @@ Problems:
 * 3D Printed wheels = We notice that cropped section from wheel, was more critical than we think.
 ![rengas4](https://user-images.githubusercontent.com/73113013/166386376-b804776a-f28d-4df6-9054-2c4717dd6d18.jpg)
 
-* Other problems, which was told above.  
+* Other problems, which was told above.
+
+### Solution: 
+
+* HC-05 = We decide to control Arduino using usb, because lack of time. This required circuit connections changes.
+
+* 3D Printed wheels = Joonas and Eemeli created support structures to fill empty space between wheel and rims. Finding right size wasn't unproblematic, but fifth time worked! 
+
+ 
+![rengas3](https://user-images.githubusercontent.com/73113013/166390048-7452c8c9-fcfd-4d3e-b189-770b0033a39b.jpg)
+
+![Renkaat1](https://user-images.githubusercontent.com/73113013/166390042-16b2b503-f26e-437a-991a-b30a665c5635.jpg)
 
 Eemeli and Joonas: Assembly, testing and configuration of the robot.
 
