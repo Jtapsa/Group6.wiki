@@ -1,6 +1,6 @@
 This week we just focused on getting this robot ready and running so most of the time we were in the fablab finishing the project. We faced many challenges and problems in the assembly process, like one of the rims breaking but we solved it by printing a new one which took several hours. We also broke our phone holder but didn't have the time required to print a new one so we ended up just kind of gluing it back together. We also made side panels to this robot so everything wasn't just kind of hanging out of the sides, the side panels were made out of cardboard at first but we decided to laser cut them out of wood board instead.
 
-### Our goal about week 5 and 6 was:
+### Our more specific goal about week 5 and 6 was:
 * Getting circuit connected 
 * 3D Printing and laser cutting all needed components
 * Getting movement code finished
@@ -54,7 +54,17 @@ Photos of the assembly
 ![photo1651503497 (5)](https://user-images.githubusercontent.com/90451715/166292100-e742f303-19db-4b90-ac0d-e9a374b5962f.jpeg)
 ![photo1651503497 (4)](https://user-images.githubusercontent.com/90451715/166292123-09cda7ba-db90-4b1b-9315-b6accf87a19c.jpeg)
 
+## Problems:
 
+We faced couple major problems and there wasn't enough time to fix all of them.
+
+Problems: 
+* HC-05 = We found out that macbook, doesn't use same frequency than HC-05, so Joonas cannot connect hes computer to arduino using Bluetooth. This is because macbook use BLE bluetooth and HC-05 diifferent. This was big setback, because we know that we don't have enough time to get needed HC-10, connect it and test it working.
+
+* 3D Printed wheels = We notice that cropped section from wheel, was more critical than we think.
+![rengas4](https://user-images.githubusercontent.com/73113013/166386376-b804776a-f28d-4df6-9054-2c4717dd6d18.jpg)
+
+* Other problems, which was told above.  
 
 Eemeli and Joonas: Assembly, testing and configuration of the robot.
 
