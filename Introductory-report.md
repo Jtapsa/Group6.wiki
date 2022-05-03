@@ -3,7 +3,7 @@ Our project idea is a face tracking robot that will move itself so the face woul
 
 We ended up on this idea by going through various designs and this seemed interesting enough to challenge ourselves, Joonas told us he was sure we could pull of the programming part and it was settled with the whole group without objections, that this was the project we would be working on as a group.
 
-Lis of other projects, which we consider also: 
+List of other projects, which we consider also: 
 
 wifi controlled car
 
