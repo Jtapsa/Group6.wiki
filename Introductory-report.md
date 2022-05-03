@@ -30,9 +30,10 @@ https://create.arduino.cc/projecthub/tangielsky/shaking-arduino-dice-39fc6a?ref=
 * Arduino Uno
 * two 3D printed wheels
 * two 3D printed rims
-* Wood "stick" for support pillars
+* 3D printed support pillars (changed to wood "stick", because printing those would be unnecessary burden on the environment)
 * Pwd wood to body
 * Screws
+* Jumpers cables
 
 ## Sustainable design:
 
