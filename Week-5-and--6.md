@@ -25,7 +25,6 @@ laser cutting worked without problems, but just before starting to 3D print whee
 
 This created unexpected problems.
 
-
 3D design of wheels for printing
 
 ![image](https://user-images.githubusercontent.com/90451715/166246924-094fdc00-5ca3-42c5-b718-9e20b8a094b3.png)
@@ -41,6 +40,8 @@ Wheel and rims were modeled separately because they were made out of different k
 
 ![image](https://user-images.githubusercontent.com/90451715/166248193-99a63af1-7531-4a03-b7f0-f0b7a145e7d7.png)
 ![image](https://user-images.githubusercontent.com/90451715/166248362-da08f672-8d63-4b37-82db-f0e284bcc9d6.png)
+
+### Getting movement code finished:
 
 Photos of the assembly 
 
