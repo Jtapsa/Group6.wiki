@@ -21,8 +21,20 @@ Cube that would have a screen on top which would act like a dice, so when you th
 
 https://create.arduino.cc/projecthub/tangielsky/shaking-arduino-dice-39fc6a?ref=user&ref_id=339804&offset=2
 
+## Bill of Materials:
 
-first model:
+* 2 DC motor
+* Free moving front wheel
+* H-bridge (L293d)
+* BreadBoard
+* Arduino Uno
+* two 3D printed wheels
+* two 3D printed rims
+* Wood "stick" for support pillars
+* Pwd wood to body
+* Screws
+
+## First model:
 
 ![image](https://user-images.githubusercontent.com/90451715/166297017-efcd2ba6-7720-4e4e-a51f-024d0d3b8f15.png)
 
