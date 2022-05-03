@@ -29,12 +29,6 @@ This created unexpected problems.
 
 ![image](https://user-images.githubusercontent.com/90451715/166246924-094fdc00-5ca3-42c5-b718-9e20b8a094b3.png)
  
-2D design for the base plates
-
-
-3D model of the entire robot which we got a 2D design from for the base plates
-
-![image](https://user-images.githubusercontent.com/90451715/166247770-c560b7c7-0b69-4a31-8cfd-a0d886d6235d.png)
 
 Wheel and rims were modeled separately because they were made out of different kinds of plastics to increase the wheels friction
 
@@ -42,6 +36,14 @@ Wheel and rims were modeled separately because they were made out of different k
 ![image](https://user-images.githubusercontent.com/90451715/166248362-da08f672-8d63-4b37-82db-f0e284bcc9d6.png)
 
 ### Getting movement code finished:
+
+Movement code need a lot of fine adjustment, because of delay of python code send strings to arduino. At the beginning moving was really unreliable and Arduino commands did not keep up with the camera movements and maked useless movements late, when those movements shouldn't been required anymore.
+
+This required delay functions in arduino code and controlling next commands.
+
+But in the end, it got to working ok.
+
+### Building a robot and get everything ready:
 
 Photos of the assembly 
 
