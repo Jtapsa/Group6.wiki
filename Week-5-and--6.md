@@ -43,6 +43,11 @@ This required delay functions in arduino code and controlling next commands.
 
 But in the end, it got to working ok.
 
+Paper planing needed moments 
+![IMG_4275](https://user-images.githubusercontent.com/73113013/166390798-b00b64f0-98b7-40f8-992e-e7fe259691a4.jpeg)
+
+
+
 ### Building a robot and get everything ready:
 
 Photos of the assembly 
@@ -69,6 +74,9 @@ Problems:
 ### Solution: 
 
 * HC-05 = We decide to control Arduino using usb, because lack of time. This required circuit connections changes.
+
+
+![IMG_4274](https://user-images.githubusercontent.com/73113013/166390838-82e24a1f-ebcb-4622-9e87-bf37653ca390.jpeg)
 
 * 3D Printed wheels = Joonas and Eemeli created support structures to fill empty space between wheel and rims. Finding right size wasn't unproblematic, but fifth time worked! 
 
