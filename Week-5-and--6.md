@@ -15,6 +15,17 @@ Joonas received help from Ivan and get circuit connected correctly.
 
 <img src="https://content.instructables.com/ORIG/FYE/ZO2I/J5CQ20QH/FYEZO2IJ5CQ20QH.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=3d940f280144fd0c526ca40ab053a6de" width="528" />
 
+But then finding huge problems in testing.
+
+### 3D Printing and laser cutting all needed components:
+
+Eemeli was ill in week 5, so Joonas was 3D printing wheels and laser cutting body. 
+
+laser cutting worked without problems, but just before starting to 3D print wheels, staff member in fablab says that wheel need little bit fine adjustment. It cannot be partly closed in both side, because it doesn't get enough support. So we cut partly closed section from second side.
+
+This created unexpected problems.
+
+
 3D design of wheels for printing
 
 ![image](https://user-images.githubusercontent.com/90451715/166246924-094fdc00-5ca3-42c5-b718-9e20b8a094b3.png)
