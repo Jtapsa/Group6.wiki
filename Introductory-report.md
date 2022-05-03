@@ -34,6 +34,10 @@ https://create.arduino.cc/projecthub/tangielsky/shaking-arduino-dice-39fc6a?ref=
 * Pwd wood to body
 * Screws
 
+## Sustainable design:
+
+ 
+
 ## First model:
 
 ![image](https://user-images.githubusercontent.com/90451715/166297017-efcd2ba6-7720-4e4e-a51f-024d0d3b8f15.png)
