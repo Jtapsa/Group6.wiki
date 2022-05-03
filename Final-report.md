@@ -26,3 +26,5 @@ What we would do in the future is to gather for meetings more frequently because
 But it teached a lot and next time we can predict certain possible problems in earlier and prepare for those.
 
 The course was very useful for the future as we got to see what it's like to build an actual machine and code it. The problems we faced help us understand what to do differently in the future.
+
+## Summarize
