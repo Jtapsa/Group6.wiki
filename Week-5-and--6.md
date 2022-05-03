@@ -77,8 +77,24 @@ Problems:
 
 ![Renkaat1](https://user-images.githubusercontent.com/73113013/166390042-16b2b503-f26e-437a-991a-b30a665c5635.jpg)
 
-Eemeli and Joonas: Assembly, testing and configuration of the robot.
+## Summary of Week:
+
+Joonas: Printing wheels + rims, laser cutting body and other objects, connecting circuit, coding movement, building robot, writing documentation, testing everything.
+
+Eemeli: Printig new rim + phone holder, laser cutting other objects, building robot, writing documentation, help testing.
 
 Petri: documentation of the process, pictures etc.
 
 Maria: Doing the documentation of the process.
+
+## Time spend: 
+
+Joonas : 6h codin, 7h printing, 3h laser cutting and design cuttings, 2h for changing circuit and testing it, 3h building robot, 6h writing document into GitHub.
+
+Eemeli : 6h printing, 4 building robot, 3h writing documentation, 2h testing.
+
+## What we learn:
+
+Joonas: Coding movement and controlling 2 DC-motor, circuit connecting, 3D-printing, Laser cutting and design with inkScape, 
+
+Eemeli: Building everything, 3D printing, testing 
