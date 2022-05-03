@@ -1,6 +1,13 @@
+## Wrapping up of the project:
+
 We built a face tracking robot that can measure the distance between an identified face and the center of the picture and adjust the picture so that the face is in the middle. To do this, it has 2 DC motors that can rotate the machine or move forward or backwards if activated at the same time. We were missing tires so we 3D printed them ourselves. We failed at adjusting the rotation of the motors so the movement would be more fluent and not as clumsy as it is right now. We succeeded in the fabrication itself and the robot came out just the way we imagined it would when we first made the 3D sketch.
 
-## Wrapping up of the project:
+![IMG_4278](https://user-images.githubusercontent.com/73113013/166391797-64a522a4-78dd-4470-b803-3d07ef6334ee.jpeg)
+
+
+![IMG_4279](https://user-images.githubusercontent.com/73113013/166391799-bbd8db4b-14e3-4c6e-a150-acc5b5899c5a.jpeg)
+
+https://user-images.githubusercontent.com/73113013/166391808-fd8ddbe8-234d-4bec-8d7b-acf1dd3bf94b.mov
 
 
 
