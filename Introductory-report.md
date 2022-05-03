@@ -5,23 +5,29 @@ We ended up on this idea by going through various designs and this seemed intere
 
 Lis of other projects, which we consider also: 
 
+wifi controlled car
+
 https://create.arduino.cc/projecthub/igorF2/widc-wi-fi-controlled-fpv-robot-8f1e09
 
+Face tracking camera
 https://create.arduino.cc/projecthub/shubhamsantosh99/face-tracker-using-opencv-and-arduino-55412e?ref=platform&ref_id=424_trending___&offset=155
+
+Ball-tracking-robot
 
 https://create.arduino.cc/projecthub/junejarohan/ball-tracking-robot-7a9865?ref=search&ref_id=360%20degree%20moving&offset=3
 
+Cube that would have a screen on top which would act like a dice, so when you throw the cube a number between 1-6 would appear on the screen.
+
 https://create.arduino.cc/projecthub/tangielsky/shaking-arduino-dice-39fc6a?ref=user&ref_id=339804&offset=2
 
-
-
-
-Other idea we thought of was a cube that would have a screen on top which would act like a dice, so when you throw the cube a number between 1-6 would appear on the screen.
 
 first model:
 
 ![image](https://user-images.githubusercontent.com/90451715/166297017-efcd2ba6-7720-4e4e-a51f-024d0d3b8f15.png)
 
+
+
+![Alkukuva](https://user-images.githubusercontent.com/73113013/166393045-529d72a5-aa1d-4148-a623-2cb6e448bb30.jpg)
 
 
 
