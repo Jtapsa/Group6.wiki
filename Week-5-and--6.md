@@ -89,7 +89,7 @@ Maria: Doing the documentation of the process.
 
 ## Time spend: 
 
-Joonas : 6h codin, 7h printing, 3h laser cutting and design cuttings, 2h for changing circuit and testing it, 3h building robot, 6h writing document into GitHub.
+Joonas : 6h coding, 7h printing, 3h laser cutting and design cuttings, 2h for changing circuit and testing it, 3h building robot, 6h writing document into GitHub.
 
 Eemeli : 6h printing, 4 building robot, 3h writing documentation, 2h testing.
 
