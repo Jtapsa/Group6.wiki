@@ -28,3 +28,24 @@ But it teached a lot and next time we can predict certain possible problems in e
 The course was very useful for the future as we got to see what it's like to build an actual machine and code it. The problems we faced help us understand what to do differently in the future.
 
 ## Summarize
+
+Main functions:
+
+* Tracking faces via phone
+
+* Mirroring face movements 
+
+* By moving with 2 DC motor
+
+Needed components:
+
+* 2 DC-motor 
+* H-bridge
+* two 3D-printed wheels
+* 3D-printed phone holder
+* Laser cut base and below plate + decorations
+* 360 degree free moving wheel
+* Arduino Uno 
+* Breadboard
+* Support pillars (cut from wood stick) 
+* Jumpers cable
