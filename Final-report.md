@@ -15,7 +15,7 @@ Link to video: https://vimeo.com/705498373
 
 We would have liked to get working bluetooth solution to send commands to arduino and also little bit more smooth moving. But both of those would possible to repair in couple of days, after this. 
 
-
+## learning and analysing project:
 
 We think this project would be very sustainable due to the increasing amount of remote work and meetings and it could help balance the remote video so you wouldn't be hopping in and out of the picture but rather stay in the middle because the camera itself would move with you.
 
