@@ -54,8 +54,8 @@ Eemeli : 6h for modeling.
 
 ## What we learn:
 
-Joonas: 
+Joonas: About different solutions for face recognition and how much more solutions android have vs iOS 
 
-Eemeli:
+Eemeli: More good trick about modeling.
 
 
