@@ -1,10 +1,24 @@
 This week we just focused on getting this robot ready and running so most of the time we were in the fablab finishing the project. We faced many challenges and problems in the assembly process, like one of the rims breaking but we solved it by printing a new one which took several hours. We also broke our phone holder but didn't have the time required to print a new one so we ended up just kind of gluing it back together. We also made side panels to this robot so everything wasn't just kind of hanging out of the sides, the side panels were made out of cardboard at first but we decided to laser cut them out of wood board instead.
 
+### Our goal about week 5 and 6 was:
+* Getting circuit connected 
+* 3D Printing and laser cutting all needed components
+* Getting movement code finished
+* Building a robot and get everything ready
+
+
+### Getting circuit connected: 
+
+Joonas received help from Ivan and get circuit connected correctly.
+
+&nbsp;
+
+<img src="https://content.instructables.com/ORIG/FYE/ZO2I/J5CQ20QH/FYEZO2IJ5CQ20QH.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=3d940f280144fd0c526ca40ab053a6de" width="528" />
 
 3D design of wheels for printing
 
 ![image](https://user-images.githubusercontent.com/90451715/166246924-094fdc00-5ca3-42c5-b718-9e20b8a094b3.png)
-
+ 
 2D design for the base plates
 
 
