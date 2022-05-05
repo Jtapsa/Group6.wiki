@@ -6,8 +6,11 @@ Adding bluetooth by afterwards would been easy, but we decided to not add it, so
 
 ## Code: 
 
-For code, i would need to set enable pin for each motor to get it works.
+For code, i would need initialize enable pin for each motor to get it works.
 &nbsp;
+&nbsp;
+
+
 <img width="469" alt="Screenshot 2022-05-05 at 20 42 34" src="https://user-images.githubusercontent.com/73113013/166981887-b6bcc8cb-7192-4e2b-8276-5df40e15c4cc.png">
 &nbsp;
 
