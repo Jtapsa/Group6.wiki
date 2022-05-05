@@ -17,7 +17,9 @@ We would have liked to get working bluetooth solution to send commands to arduin
 
 ## Learning and analysing project:
 
-We think this project would be very sustainable due to the increasing amount of remote work and meetings. Currently code detecting only faces but it would be easy to expand to detect also bodies and those movemetns. This could for example be controlled via body movements and help studenst or workers to get more about remote meetings or lessons. It could help balance the remote video so you wouldn't be hopping in and out of the picture but rather stay in the middle because the camera itself would move with you and also focusing into person who is speaking currently. Meeting participant/participants could show you things by getting robot where they are via movements. 
+We think this project would be very sustainable due to the increasing amount of remote work and meetings. Currently code detecting only faces but it would be easy to expand to detect also bodies and those movemetns. This could for example be controlled via body movements and help studenst or workers to get more about remote meetings or lessons. It could help balance the remote video so you wouldn't be hopping in and out of the picture but rather stay in the middle because the camera itself would move with you and also focusing into person who is speaking currently. Meeting participant/participants could show you things by getting robot where they are via movements.
+
+### More about sustainability in WIKI section: Sustainability and Improved Version 
 
 More effective remote meettings, reduce need of face to face meettings, which help sustainability, bu lowering emissions from transport.
 
