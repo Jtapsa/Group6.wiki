@@ -98,3 +98,19 @@ But in printing version holes are all same size, as an exception yellow pillars,
 
 <img width="484" alt="Screenshot 2022-05-05 at 22 55 38" src="https://user-images.githubusercontent.com/73113013/167016189-b94d28b6-566c-42c3-aaa3-3821b444b334.png">
 
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+Pillars structure (corner squares will be cut of in laser printing): 
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+<img width="120" alt="Screenshot 2022-05-05 at 23 16 50" src="https://user-images.githubusercontent.com/73113013/167018800-8fed2629-de93-4a5d-a4ce-23c82270942a.png">
+
+### Wheels: 
+
