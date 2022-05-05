@@ -1,6 +1,6 @@
 
 
-### Bluetooth:
+## Bluetooth:
 
 Adding bluetooth by afterwards would been easy, but we decided to not add it, so you don't have to find us again new component (HC-10). But I know, which changes i would need to do for adding HC-10 and get it working.
 
@@ -52,5 +52,5 @@ Current:
 
 To sustainability i would have now couple improvements, if i was doing project again.  
 
-## Body: 
+### Body: 
 
