@@ -73,7 +73,7 @@ In current version we used pillar only in front, this way:
 &nbsp;
 &nbsp;
  
-In this structure: 
+In Improved version pillars are structured this way:
 
 Colors representing which size of pillars comes, which towards. And size is actual size of pillars.
 
