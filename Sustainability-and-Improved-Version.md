@@ -108,3 +108,11 @@ Pillars structure (corner squares will be cut of in laser printing):
 
 ### Wheels: 
 
+In afterwards, i would considering in sustainability point of view maybe buyed back wheels, instead of 3D-printing those. Because 3D-printed wheels start to decompose very quickly, so you have to re print those often.
+
+&nbsp;
+&nbsp;
+
+![IMG_4287](https://user-images.githubusercontent.com/73113013/167020473-0a3a13fb-20c1-4d70-9e27-ebce0e440d66.JPG)
+
+
