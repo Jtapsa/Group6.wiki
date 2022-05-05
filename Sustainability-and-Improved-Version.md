@@ -9,14 +9,20 @@ Adding bluetooth by afterwards would been easy, but we decided to not add it, so
 For code, i would need initialize enable pin for each motor to get it works.
 &nbsp;
 &nbsp;
+&nbsp;
+&nbsp;
 
 
 <img width="469" alt="Screenshot 2022-05-05 at 20 42 34" src="https://user-images.githubusercontent.com/73113013/166981887-b6bcc8cb-7192-4e2b-8276-5df40e15c4cc.png">
 &nbsp;
 &nbsp;
 &nbsp;
+&nbsp;
+&nbsp;
 
 For inside void setup(), i have to set enable those two pins, so both motors get power.
+&nbsp;
+&nbsp;
 &nbsp;
 &nbsp;
 
