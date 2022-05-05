@@ -54,3 +54,22 @@ To sustainability i would have now couple improvements, if i was doing project a
 
 ### Body: 
 
+For body i wouldn't need as many wood pillar anymore, because body could support itself and phone. Back, front and side walls, would been recessed into below and top base. For code section, where is all needed inkscape files, there is directly updated versions, which i made. We could have been print our body again, but i we talk about sustainability, it would been kind of wasting materials.
+
+Back wall is still united. But side and front walls would been combination of 3 different size pillars. 
+
+Pillars solution, because it looks nice and it would also save materials and that way be more sustainability. 
+
+In current version we used pillar only in front, this way: 
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+<img width="345" alt="Screenshot 2022-05-05 at 21 50 30" src="https://user-images.githubusercontent.com/73113013/167013916-2c5aaf3e-d705-4d15-90c1-4d9f18a17674.png">
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+ 
