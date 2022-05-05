@@ -78,6 +78,9 @@ Problems:
 
 ![IMG_4274](https://user-images.githubusercontent.com/73113013/166390838-82e24a1f-ebcb-4622-9e87-bf37653ca390.jpeg)
 
+<img width="663" alt="Screenshot 2022-05-05 at 21 17 37" src="https://user-images.githubusercontent.com/73113013/166988262-33de03bf-a09e-4001-9e81-5439da404313.png">
+
+
 * 3D Printed wheels = Joonas and Eemeli created support structures to fill empty space between wheel and rims. Finding right size wasn't unproblematic, but fifth time worked! 
 
  
