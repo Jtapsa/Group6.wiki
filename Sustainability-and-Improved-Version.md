@@ -73,3 +73,28 @@ In current version we used pillar only in front, this way:
 &nbsp;
 &nbsp;
  
+In this structure: 
+
+Colors representing which size of pillars comes, which towards. And size is actual size of pillars.
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+<img width="411" alt="Screenshot 2022-05-05 at 22 52 46" src="https://user-images.githubusercontent.com/73113013/167015761-9f5105dc-e92a-4ce9-8427-a7739167462e.png">
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+But in printing version holes are all same size, as an exception yellow pillars, which have too small by itself.
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+<img width="484" alt="Screenshot 2022-05-05 at 22 55 38" src="https://user-images.githubusercontent.com/73113013/167016189-b94d28b6-566c-42c3-aaa3-3821b444b334.png">
+
