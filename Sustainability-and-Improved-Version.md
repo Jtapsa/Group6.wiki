@@ -100,8 +100,7 @@ But in printing version holes are all same size, as an exception yellow pillars,
 
 &nbsp;
 &nbsp;
-&nbsp;
-&nbsp;
+
 
 Pillars structure (corner squares will be cut of in laser printing): 
 
