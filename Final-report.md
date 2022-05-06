@@ -7,9 +7,10 @@ We built a face tracking robot that can measure the distance between an identifi
 
 ![IMG_4279](https://user-images.githubusercontent.com/73113013/166391799-bbd8db4b-14e3-4c6e-a150-acc5b5899c5a.jpeg)
 
-<img width="1020" alt="Screenshot 2022-05-02 at 23 14 54" src="https://user-images.githubusercontent.com/73113013/166319279-e283be08-557f-4c3e-ab81-26b94cf9164a.png">
+<img width="816" alt="Screenshot 2022-05-06 at 16 14 49" src="https://user-images.githubusercontent.com/73113013/167138732-f2ee5c06-4126-46c8-b77a-07ce4a27318f.png">
 
-Link to video: https://vimeo.com/705498373
+
+Link to video: https://vimeo.com/706936174
 
 ## What's missing: 
 
