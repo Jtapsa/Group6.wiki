@@ -2,7 +2,7 @@
 
 ## Bluetooth:
 
-Adding bluetooth by afterwards would been easy, but we decided to not add it, so you don't have to find us again new component (HC-10). But I know, which changes i would need to do for adding HC-10 and get it working.
+Adding bluetooth by afterwards would been easy, but we decided to not add it, so you don't have to find us again new component (HC-10). But I know, which changes i would need to do for adding HM10 and get it working.
 
 ## Code: 
 
@@ -165,6 +165,22 @@ In afterwards, i would considering in sustainability point of view maybe buyed b
 &nbsp;
 
 ![IMG_4287](https://user-images.githubusercontent.com/73113013/167020473-0a3a13fb-20c1-4d70-9e27-ebce0e440d66.JPG)
+
+## Summarize
+
+Needed components to this version:
+
+* 2 DC-motor 
+* H-bridge
+* two 3D-printed wheels
+* 3D-printed phone holder
+* Laser cut base and below plate + decorations
+* 360 degree free moving wheel
+* Arduino Uno 
+* Breadboard
+* Additional power source
+* HM10 (if you have MacBook) HC-05 works otherwise 
+* Jumpers cable
 
 
 #### By Joonas
