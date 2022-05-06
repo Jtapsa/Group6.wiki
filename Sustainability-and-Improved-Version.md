@@ -69,6 +69,8 @@ Instead of improving neural network, we get some improvement by adding minimum s
 
 faces = face_cascade.detectMultiScale(gray, 1.1, 6, minSize=(150, 150), flags=cv2.CASCADE_SCALE_IMAGE)
 
+I also try to add eye detecting to choose, which are faces and which not. But again OpenCV neural network didn't work perfectly and it dected 10-12 eyes in same face.. 
+
 ##### Problem (Python code send too much command to Arduino):
 
 Because of Arduino recive to much commands, it get expired commands and don't recognize that robot have moved enough in real.
