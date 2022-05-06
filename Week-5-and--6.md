@@ -64,7 +64,7 @@ Photos of the assembly
 We faced couple major problems and there wasn't enough time to fix all of them.
 
 Problems: 
-* HC-05 = We found out that macbook, doesn't use same frequency than HC-05, so Joonas cannot connect hes computer to arduino using Bluetooth. This is because macbook use BLE bluetooth and HC-05 diifferent. This was big setback, because we know that we don't have enough time to get needed HC-10, connect it and test it working.
+* HC-05 = We found out that macbook, doesn't use same frequency than HC-05, so Joonas cannot connect hes computer to arduino using Bluetooth. This is because macbook use BLE bluetooth and HC-05 diifferent. This was big setback, because we know that we don't have enough time to get needed HM10, connect it and test it working.
 
 * 3D Printed wheels = We notice that cropped section from wheel, was more critical than we think.
 ![rengas4](https://user-images.githubusercontent.com/73113013/166386376-b804776a-f28d-4df6-9054-2c4717dd6d18.jpg)
