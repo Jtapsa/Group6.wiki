@@ -59,7 +59,32 @@ Link to video: https://vimeo.com/706936174
 
 #### Code changes:
 
-##### test
+##### Problem (detecting other objects, than faces):
+
+This is major problem and current version example video you can see that it detect invalid faces. Because in those, situations it don't calculate real face difference correctly and give invalid commands. This problem is from OpenVC neural network, so we can't improve that easily.
+
+Solution: 
+
+Instead of improving neural network, we get some improvement by adding minimum size of object, which can bee detected as face.
+
+faces = face_cascade.detectMultiScale(gray, 1.1, 6, minSize=(150, 150), flags=cv2.CASCADE_SCALE_IMAGE)
+
+##### Problem (Python code send too much command to Arduino):
+
+Because of Arduino recive to much commands, it get expired commands and don't recognize that robot have moved enough in real.
+
+Solution: 
+
+Creating loop in Python code. I can't use time.sleep(), because otherwise video isn't real time and enable invalid commands. Loop controlling that only every fifth time code can reach loop, where commands are sended to Arduino.
+
+
+<img width="638" alt="Screenshot 2022-05-06 at 17 50 20" src="https://user-images.githubusercontent.com/73113013/167157879-570f3def-6f0b-49ae-903d-6ae75bdb57a9.png">
+
+
+Also Arduino code controlling that previous commands can't be implement too many times in row. 
+
+
+<img width="285" alt="Screenshot 2022-05-06 at 17 53 46" src="https://user-images.githubusercontent.com/73113013/167158229-04a3b4e3-ea1c-428e-b9cd-c25a797f45fd.png">
 
 
 
