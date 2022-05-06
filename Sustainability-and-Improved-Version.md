@@ -86,6 +86,15 @@ Also Arduino code controlling that previous commands can't be implement too many
 
 <img width="285" alt="Screenshot 2022-05-06 at 17 53 46" src="https://user-images.githubusercontent.com/73113013/167158229-04a3b4e3-ea1c-428e-b9cd-c25a797f45fd.png">
 
+##### Problem (Not smooth moving):
+
+Solution: 
+
+Creating also alternatives commands like go right and also go right little etc. by controlling delay parametres in Arduino code
+
+
+<img width="290" alt="Screenshot 2022-05-06 at 17 58 06" src="https://user-images.githubusercontent.com/73113013/167159052-12e4f2f5-b059-4c83-ba5b-e48de7349702.png">
+
 
 
 ## Sustainability:
